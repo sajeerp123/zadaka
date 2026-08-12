@@ -46,18 +46,19 @@ export default function GeneralPage() {
     };
 
     try {
-      if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL !== "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE") {
+      if (GOOGLE_SCRIPT_URL) {
         await fetch(GOOGLE_SCRIPT_URL, {
           method: "POST",
           mode: "no-cors",
-          headers: { "Content-Type": "application/json" },
+          redirect: "follow",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
           body: JSON.stringify(payload),
         });
       } else {
-        console.warn("Google Script URL not configured yet. Payload:", payload);
+        console.warn("Google Script URL is missing.");
       }
       setIsSubmitted(true);
-    } catch (err) {
+    }catch (err) {
       console.error("Submission error:", err);
       setErrorMessage("Failed to submit details. Please try again.");
     } finally {
