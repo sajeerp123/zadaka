@@ -37,7 +37,7 @@ export default function Footer() {
                 info@example.org
               </a>
             </li>
-            <li>Phone: +1 (555) 012-3456</li>
+            <li>Phone: +974 55738950</li>
             <li>Address: 123 Compassion Avenue, Hope City</li>
           </ul>
         </div>

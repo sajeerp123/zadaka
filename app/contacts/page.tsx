@@ -2,8 +2,7 @@
 
 import { useState } from "react";
 
-// Paste your copied Web App URL inside the quotes below:
-const GOOGLE_SCRIPT_URL = "PASTE_YOUR_COPIED_URL_HERE";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzu9Gi8LAyMsexmwVnZe6v2D7mK0qSDLgXeZ-9VkzkNDjywRB6THmj_hxhDJw3RicI80g/exec";
 
 export default function ContactsPage() {
   const [formData, setFormData] = useState({
@@ -32,17 +31,13 @@ export default function ContactsPage() {
     };
 
     try {
-      if (GOOGLE_SCRIPT_URL && !GOOGLE_SCRIPT_URL.includes("https://script.google.com/macros/s/AKfycbzu9Gi8LAyMsexmwVnZe6v2D7mK0qSDLgXeZ-9VkzkNDjywRB6THmj_hxhDJw3RicI80g/exec")) {
-        await fetch(GOOGLE_SCRIPT_URL, {
-          method: "POST",
-          mode: "no-cors",
-          redirect: "follow",
-          headers: { "Content-Type": "text/plain;charset=utf-8" },
-          body: JSON.stringify(payload),
-        });
-      } else {
-        console.warn("Please replace GOOGLE_SCRIPT_URL with your copied Apps Script deployment URL.");
-      }
+      await fetch(GOOGLE_SCRIPT_URL, {
+        method: "POST",
+        mode: "no-cors",
+        redirect: "follow",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload),
+      });
       setIsSubmitted(true);
     } catch (err) {
       console.error("Submission error:", err);

@@ -47,7 +47,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div className="relative aspect-[4/5] overflow-hidden rounded-2xl shadow-lg sm:col-span-2 sm:aspect-[16/10] lg:col-span-1 lg:aspect-[4/5]">
             <Image
-  src="https://lh3.googleusercontent.com/d/1Vlg3O6OmOGm3IvLhvbJqsYEPKzcfutz0"
+  src="https://lh3.googleusercontent.com/d/1B2B0aiXRYGQctTu8cu8zp0_NRno8DfWN"
   alt="Description of image"
   fill
   className="object-cover"
@@ -55,7 +55,7 @@ export default function HomePage() {
             </div>
             <div className="relative aspect-[4/5] overflow-hidden rounded-2xl shadow-lg">
             <Image
-  src="https://lh3.googleusercontent.com/d/1Vlg3O6OmOGm3IvLhvbJqsYEPKzcfutz0"
+  src="https://lh3.googleusercontent.com/d/10dI5tBa_LG1O3cYYt9NYJPsIV_9IhHMM"
   alt="Description of image"
   fill
   className="object-cover"

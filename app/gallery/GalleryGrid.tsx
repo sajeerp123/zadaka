@@ -13,13 +13,12 @@ export interface GalleryItem {
   caption?: string;
 }
 
-// Custom sample data referencing local public images
 const galleryItems: GalleryItem[] = [
   {
     id: "1",
     title: "Community Relief Distribution",
     category: "Events",
-    imageUrl: "/images/project1.jfif",
+    imageUrl: "https://lh3.googleusercontent.com/d/1ci4RE1RsTiHsQrD3PtOeyeiC3WZs2exR",
     location: "Kolkata, India",
     date: "Aug 2026",
     caption: "Providing essential food kits, clean drinking water, and immediate supplies to over 200 families.",
@@ -28,7 +27,7 @@ const galleryItems: GalleryItem[] = [
     id: "2",
     title: "Sustainable Housing Initiative",
     category: "Projects",
-    imageUrl: "/images/project2.jpg",
+    imageUrl: "https://lh3.googleusercontent.com/d/1kAqfSu8PkDLaAq5mrosQwHMtXO3dPmfF",
     location: "Rural West Bengal",
     date: "Jul 2026",
     caption: "Rebuilding resilient homes and roofing structures for vulnerable families prior to the monsoon season.",
@@ -37,37 +36,10 @@ const galleryItems: GalleryItem[] = [
     id: "3",
     title: "Direct Case Sponsorship Handover",
     category: "Sponsorships",
-    imageUrl: "/images/project3.jfif",
+    imageUrl: "https://lh3.googleusercontent.com/d/1i5e0mMoD7g0uOsjVn1SsV_8OfLEnTFlq",
     location: "District Office",
     date: "Jun 2026",
     caption: "Connecting generous sponsors directly with verified medical and educational support cases.",
-  },
-  {
-    id: "4",
-    title: "Youth Skill & Education Workshop",
-    category: "Community",
-    imageUrl: "/images/project6.jpg",
-    location: "Community Center",
-    date: "May 2026",
-    caption: "Empowering children and young adults through foundational learning modules and mentorship.",
-  },
-  {
-    id: "5",
-    title: "Clean Water Well Construction",
-    category: "Projects",
-    imageUrl: "/images/project7.jfif",
-    location: "Village Site #4",
-    date: "Apr 2026",
-    caption: "Installing sustainable deep water wells to ensure permanent safe drinking water access.",
-  },
-  {
-    id: "6",
-    title: "Annual Volunteer Recognition",
-    category: "Events",
-    imageUrl: "/images/project8.jfif",
-    location: "Main Auditorium",
-    date: "Mar 2026",
-    caption: "Celebrating the dedicated volunteers whose grassroots work drives our vision forward every day.",
   },
 ];
 
